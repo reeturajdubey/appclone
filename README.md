@@ -16,18 +16,6 @@ Claude Desktop, ChatGPT, Cursor and similar apps allow one signed-in account per
 
 You need macOS 13 or later and Apple's free Command Line Tools (`xcode-select --install`). AppClone is built on your own Mac, so there's nothing to unblock in System Settings, and it doesn't need `sudo`.
 
-### With Homebrew
-
-```
-brew install reeturajdubey/tap/appclone
-```
-
-This installs the `appclone` command. To update, run `brew upgrade appclone`, quit your clones, then run `appclone refresh --all`. To uninstall, run `brew uninstall appclone`.
-
-### From source
-
-Use this if you want the windowed app too, or don't use Homebrew. Pick one way or the other, not both.
-
 ```
 git clone https://github.com/reeturajdubey/appclone.git
 cd appclone
@@ -38,7 +26,7 @@ That installs the `appclone` command in `~/.local/bin`. The script tells you if 
 
 To update, run `git pull`, `./install.sh` again and then `appclone refresh --all`. To uninstall, run `./uninstall.sh`.
 
-Either way, uninstalling leaves your clones and their data alone. Remove those first with `appclone remove` if you don't want them.
+Uninstalling leaves your clones and their data alone. Remove those first with `appclone remove` if you don't want them.
 
 ## What you get
 
@@ -74,7 +62,7 @@ appclone launch claude-work
 
 ![AppClone's New Clone screens: choosing which app to clone, then setting the clone's name, badge and colour](docs/images/app.png)
 
-Prefer clicking? `./install.sh --with-app`, from the source folder, puts AppClone in `~/Applications`. It creates, opens, signs in to, refreshes and removes clones. Its menu-bar item shows which ones need a refresh, for as long as AppClone is open. Renaming, changing an icon and `doctor` are only in the command-line tool.
+Prefer clicking? `./install.sh --with-app` puts AppClone in `~/Applications`. It creates, opens, signs in to, refreshes and removes clones. Its menu-bar item shows which ones need a refresh, for as long as AppClone is open. Renaming, changing an icon and `doctor` are only in the command-line tool.
 
 ## How it works
 
