@@ -1,0 +1,17 @@
+.DS_Store
+.build/
+.swiftpm/
+*.xcodeproj
+xcuserdata/
+DerivedData/
+*.log
+.env
+.env.*
+*.pem
+*.p12
+profiles/
+
+# Working notes, kept on this machine only
+/PLAN.md
+/spike/
+/docs/isolation-findings.md

@@ -1,0 +1,26 @@
+{
+  "id": "claude",
+  "displayName": "Claude",
+  "sourceBundleIds": ["com.anthropic.claudefordesktop"],
+  "searchPaths": ["/Applications/Claude.app", "~/Applications/Claude.app"],
+  "strategy": "electron-userdata",
+  "args": ["--user-data-dir=$PROFILE/userData"],
+  "env": {
+    "HOME": "$PROFILE/home",
+    "CFFIXED_USER_HOME": "$PROFILE/home"
+  },
+  "homeLinks": ["Library/Keychains", ".ssh", ".gitconfig"],
+  "shellFiles": [".zshenv", ".zprofile", ".zshrc", ".zlogin", ".bash_profile", ".bashrc", ".profile"],
+  "urlSchemes": ["claude"],
+  "stripEntitlements": [
+    "keychain-access-groups",
+    "com.apple.security.application-groups",
+    "com.apple.application-identifier"
+  ],
+  "cli": { "command": "claude", "env": { "CLAUDE_CONFIG_DIR": "$PROFILE/cli" } },
+  "configSeed": {
+    "userData/claude_desktop_config.json": { "coworkUserFilesPath": "~/Claude-$SLUG" }
+  },
+  "knownSharedPaths": [],
+  "notes": "Isolation measured in Phase 0, signed out. The original's Chrome extension keeps talking to the original."
+}

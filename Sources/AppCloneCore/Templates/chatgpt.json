@@ -1,0 +1,52 @@
+{
+  "id": "chatgpt",
+  "displayName": "ChatGPT",
+  "sourceBundleIds": [
+    "com.openai.codex"
+  ],
+  "searchPaths": [
+    "/Applications/ChatGPT.app",
+    "~/Applications/ChatGPT.app"
+  ],
+  "strategy": "electron-userdata",
+  "args": [
+    "--user-data-dir=$PROFILE/userData"
+  ],
+  "env": {
+    "HOME": "$PROFILE/home",
+    "CFFIXED_USER_HOME": "$PROFILE/home",
+    "CODEX_HOME": "$PROFILE/home/.codex",
+    "CODEX_ELECTRON_USER_DATA_PATH": "$PROFILE/userData",
+    "CODEX_SPARKLE_ENABLED": "false"
+  },
+  "homeLinks": [
+    "Library/Keychains",
+    ".ssh",
+    ".gitconfig"
+  ],
+  "shellFiles": [
+    ".zshenv",
+    ".zprofile",
+    ".zshrc",
+    ".zlogin",
+    ".bash_profile",
+    ".bashrc",
+    ".profile"
+  ],
+  "urlSchemes": [
+    "codex"
+  ],
+  "stripEntitlements": [
+    "keychain-access-groups",
+    "com.apple.security.application-groups",
+    "com.apple.application-identifier"
+  ],
+  "cli": {
+    "command": "codex",
+    "env": {
+      "CODEX_HOME": "$PROFILE/home/.codex"
+    }
+  },
+  "keychainItem": "Codex Storage Key",
+  "notes": "CODEX_SPARKLE_ENABLED turns off the updater, which would replace the clone with the original."
+}

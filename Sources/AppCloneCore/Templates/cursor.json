@@ -1,0 +1,44 @@
+{
+  "id": "cursor",
+  "displayName": "Cursor",
+  "sourceBundleIds": [
+    "com.todesktop.230313mzl4w4u92"
+  ],
+  "searchPaths": [
+    "/Applications/Cursor.app",
+    "~/Applications/Cursor.app"
+  ],
+  "strategy": "electron-userdata",
+  "args": [
+    "--user-data-dir=$SHORT/Cursor",
+    "--disable-updates"
+  ],
+  "env": {
+    "HOME": "$PROFILE/home",
+    "CFFIXED_USER_HOME": "$PROFILE/home",
+    "VSCODE_APPDATA": "$SHORT"
+  },
+  "homeLinks": [
+    "Library/Keychains",
+    ".ssh",
+    ".gitconfig"
+  ],
+  "shellFiles": [
+    ".zshenv",
+    ".zprofile",
+    ".zshrc",
+    ".zlogin",
+    ".bash_profile",
+    ".bashrc",
+    ".profile"
+  ],
+  "urlSchemes": [
+    "cursor"
+  ],
+  "stripEntitlements": [
+    "keychain-access-groups",
+    "com.apple.security.application-groups",
+    "com.apple.application-identifier"
+  ],
+  "notes": "The data folder has a short path because a socket goes there. VSCODE_APPDATA is for the `cursor` terminal command, which doesn't get the arguments. Extensions, MCP servers and skills are in ~/.cursor, which is the clone's own too."
+}

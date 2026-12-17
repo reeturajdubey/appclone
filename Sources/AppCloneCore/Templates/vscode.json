@@ -1,0 +1,44 @@
+{
+  "id": "vscode",
+  "displayName": "Visual Studio Code",
+  "sourceBundleIds": [
+    "com.microsoft.VSCode"
+  ],
+  "searchPaths": [
+    "/Applications/Visual Studio Code.app",
+    "~/Applications/Visual Studio Code.app"
+  ],
+  "strategy": "electron-userdata",
+  "args": [
+    "--user-data-dir=$SHORT/Code",
+    "--disable-updates"
+  ],
+  "env": {
+    "HOME": "$PROFILE/home",
+    "CFFIXED_USER_HOME": "$PROFILE/home",
+    "VSCODE_APPDATA": "$SHORT"
+  },
+  "homeLinks": [
+    "Library/Keychains",
+    ".ssh",
+    ".gitconfig"
+  ],
+  "shellFiles": [
+    ".zshenv",
+    ".zprofile",
+    ".zshrc",
+    ".zlogin",
+    ".bash_profile",
+    ".bashrc",
+    ".profile"
+  ],
+  "urlSchemes": [
+    "vscode"
+  ],
+  "stripEntitlements": [
+    "keychain-access-groups",
+    "com.apple.security.application-groups",
+    "com.apple.application-identifier"
+  ],
+  "notes": "As for Cursor: a short data folder path, and VSCODE_APPDATA for the `code` terminal command. Extensions are in the clone's own ~/.vscode."
+}

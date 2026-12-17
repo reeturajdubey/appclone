@@ -1,0 +1,37 @@
+{
+  "id": "generic-electron",
+  "displayName": "Any Electron app",
+  "sourceBundleIds": [],
+  "searchPaths": [],
+  "strategy": "electron-userdata",
+  "args": [
+    "--user-data-dir=$PROFILE/userData"
+  ],
+  "env": {
+    "HOME": "$PROFILE/home",
+    "CFFIXED_USER_HOME": "$PROFILE/home"
+  },
+  "homeLinks": [
+    "Library/Keychains",
+    ".ssh",
+    ".gitconfig"
+  ],
+  "shellFiles": [
+    ".zshenv",
+    ".zprofile",
+    ".zshrc",
+    ".zlogin",
+    ".bash_profile",
+    ".bashrc",
+    ".profile"
+  ],
+  "urlSchemes": [
+    "*"
+  ],
+  "stripEntitlements": [
+    "keychain-access-groups",
+    "com.apple.security.application-groups",
+    "com.apple.application-identifier"
+  ],
+  "notes": "For apps without a template; needs --source. Not tested with any particular app, so check it with `appclone doctor --leaks`."
+}
