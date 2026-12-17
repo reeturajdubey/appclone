@@ -4,9 +4,7 @@
 
 Run a second, fully independent copy of your Mac apps, each with its own account.
 
-[![Watch the 40-second demo: making a second copy of Claude](docs/images/demo-poster.jpg)](docs/demo.mp4)
-
-*Click the picture to watch: 40 seconds, with music.*
+https://github.com/user-attachments/assets/3b7d985a-29f2-447d-bfb0-1a2603824ca2
 
 Claude Desktop, ChatGPT, Cursor and similar apps allow one signed-in account per macOS user. If you have a personal account and a work account, you end up logging out and back in, and you lose local state each time. AppClone makes a real second copy of the app so both accounts can stay signed in side by side.
 
