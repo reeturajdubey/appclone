@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" role="img" aria-label="AppClone: an app tile and its copy, which has a red badge">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1C5C58"/><stop offset="1" stop-color="#0E3533"/></linearGradient>
+<mask id="back"><rect width="1024" height="1024" fill="#fff"/><rect x="354" y="354" width="432" height="432" rx="120" fill="#000"/></mask>
+<mask id="front"><rect width="1024" height="1024" fill="#fff"/><circle cx="730" cy="730" r="110" fill="#000"/></mask>
+</defs>
+<rect x="100" y="100" width="824" height="824" rx="186" fill="url(#bg)"/>
+<rect x="222" y="222" width="376" height="376" rx="92" fill="#F2B84B" mask="url(#back)"/>
+<rect x="382" y="382" width="376" height="376" rx="92" fill="#FFF9EC" mask="url(#front)"/>
+<circle cx="730" cy="730" r="82" fill="#E11D48"/>
+</svg>

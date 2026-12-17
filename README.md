@@ -1,4 +1,4 @@
-# AppClone
+# <img src="docs/images/icon.svg" width="44" align="top" alt=""> AppClone
 
 ![Two windows of the same chat app open at once: one signed in as you@home, and its clone, with a W badge on its icon, signed in as you@work](docs/images/banner.svg)
 
