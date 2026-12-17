@@ -1,5 +1,7 @@
 # AppClone
 
+![Two windows of the same chat app open at once: one signed in as you@home, and its clone, with a W badge on its icon, signed in as you@work](docs/images/banner.svg)
+
 Run a second, fully independent copy of your Mac apps, each with its own account.
 
 Claude Desktop, ChatGPT, Cursor and similar apps allow one signed-in account per macOS user. If you have a personal account and a work account, you end up logging out and back in, and you lose local state each time. AppClone makes a real second copy of the app so both accounts can stay signed in side by side.
@@ -51,6 +53,8 @@ appclone launch claude-work
 | `appclone shell <slug>` | Print a shell function that runs `codex` with the clone's settings, or `claude` with a separate profile for that clone |
 
 ## The app
+
+![AppClone's New Clone screens: choosing which app to clone, then setting the clone's name, badge and colour](docs/images/app.png)
 
 Prefer clicking? `./install.sh --with-app` puts AppClone in `~/Applications`. It creates, opens, signs in to, refreshes and removes clones. Its menu-bar item shows which ones need a refresh, for as long as AppClone is open. Renaming, changing an icon and `doctor` are only in the command-line tool.
 
